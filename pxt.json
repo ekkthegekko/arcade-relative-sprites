@@ -1,0 +1,17 @@
+{
+    "name": "relative-sprites",
+    "version": "1.0.0",
+    "description": "Add parent-child relationships and local positioning to MakeCode Arcade sprites.",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md",
+        "LICENSE"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
